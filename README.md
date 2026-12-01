@@ -218,6 +218,21 @@ A graph data science pipeline on a student social network that compares communit
 🔗 [View Repository →](https://github.com/zakariatabati/graph-data-science-student-network)
 
 </td>
+<td width="50%" valign="top">
+
+### 📄 DocuMind
+**Local RAG assistant for PDF documents**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+
+A terminal-based Retrieval-Augmented Generation assistant that indexes PDFs into chunks, retrieves the most relevant passages with FAISS and MiniLM embeddings, and answers questions with page-level source citations using a local Ollama model, with no paid API required.
+
+🔗 [View Repository →](https://github.com/zakariatabati/DocuMind)
+
+</td>
 </tr>
 </table>
 
